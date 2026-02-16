@@ -1,5 +1,6 @@
 // app/layout.tsx (SERVER)
 import Link from "next/link";
+import Script from "next/script";
 import SideNav from "@components/SideNav";
 import MobileNav from "@components/MobileNav";
 import "./globals.css";
@@ -25,6 +26,20 @@ export default async function RootLayout({ children }) {
 
   return (
     <html lang="en">
+      <head>
+        <Script
+          strategy="afterInteractive"
+          src="https://www.googletagmanager.com/gtag/js?id=G-NDLHJB0Q1B"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-NDLHJB0Q1B');
+          `}
+        </Script>
+      </head>
       <body>
         <div className="layout">
           {/* DESKTOP */}
