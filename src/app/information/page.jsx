@@ -76,7 +76,7 @@ export default function InformationPage() {
           <h3>2017</h3>
           <p>
             "Lungs of Sugar," installation of three films at OnArte, Minusio,
-            Switzerland, curated by Katrin Wolkowicz
+            Switzerland, curated by Kathrin Wolkowicz
           </p>
         </div>
 
@@ -876,7 +876,7 @@ export default function InformationPage() {
             Institute, Copenhagen
           </li>
           <li>
-            Katrin Wolkowicz, <em>Re-relating in Art Practice</em>, Rotterdam 2021,{" "}
+            Kathrin Wolkowicz, <em>Re-relating in Art Practice</em>, Rotterdam 2021,{" "}
             <em>Ailanthus Thru Azalea</em>, an interview with Andrea Callard by
             Walter Forsberg, pp. 21-30
           </li>
