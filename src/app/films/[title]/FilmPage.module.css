@@ -85,23 +85,33 @@
   display: block;
 }
 
+/* Matches Works on Paper's .description: block layout (not flex,
+   so adjacent <p> margins collapse normally instead of stacking),
+   same max-width, font-size, and line-height. */
 .filmDescription {
-  display: flex;
   width: 100%;
-  flex-direction: column;
-
+  max-width: 700px;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-top: 2rem;
 }
 
 .filmDescription p {
-  max-width: 700px;
+  margin: 0 0 1.1em;
+}
+
+.filmDescription p:last-child {
+  margin-bottom: 0;
 }
 
 .textLink {
-  color: #2563eb; /* or whatever blue you want */
+  color: #2563eb;
+  /* or whatever blue you want */
   text-decoration: underline;
   transition: color 0.2s;
 }
 
 .textLink:hover {
-  color: #1d4ed8; /* darker blue on hover */
+  color: #1d4ed8;
+  /* darker blue on hover */
 }

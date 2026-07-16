@@ -43,6 +43,11 @@ export default async function FilmPage({ params }) {
     title: decodeURIComponent(title),
   });
   console.log(film);
+
+  console.log(JSON.stringify(film.descriptionRich, null, 2));
+  console.log("legacy description:", film.description);
+
+  
   if (!film) {
     return (
       <div className="max-w-3xl mx-auto p-8">
