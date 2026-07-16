@@ -35,7 +35,16 @@ export default function InformationPage() {
       </section>
 
       <section className={styles.section}>
-        <h2>Screenings and Performances (partial list)</h2>
+        <h2>Screenings and Presentations (partial list)</h2>
+
+        <div className={styles.entry}>
+          <h3>2026</h3>
+          <p>
+            Screening of M/W/F Video Club material in collaboration with Ana
+            Marie and XFR Collective at 15th Orphans Film Symposium, Wexner
+            Center for the Arts, The Ohio State University
+          </p>
+        </div>
 
         <div className={styles.entry}>
           <h3>2024</h3>
@@ -876,9 +885,9 @@ export default function InformationPage() {
             Institute, Copenhagen
           </li>
           <li>
-            Kathrin Wolkowicz, <em>Re-relating in Art Practice</em>, Rotterdam 2021,{" "}
-            <em>Ailanthus Thru Azalea</em>, an interview with Andrea Callard by
-            Walter Forsberg, pp. 21-30
+            Kathrin Wolkowicz, <em>Re-relating in Art Practice</em>, Rotterdam
+            2021, <em>Ailanthus Thru Azalea</em>, an interview with Andrea
+            Callard by Walter Forsberg, pp. 21-30
           </li>
           <li>
             <em>Magasin, Especes D'Espace</em>, The Eighties First Part, pp.
