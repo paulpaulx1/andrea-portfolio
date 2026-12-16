@@ -40,6 +40,14 @@ export default function InformationPage() {
         <div className={styles.entry}>
           <h3>2026</h3>
           <p>
+            Screening of Short Films 1974-2026, Webster University Film Series,
+            curated by Pete Timmermann
+          </p>
+          <p>
+            Screening of Short Films 1974-1984, Dissonant Works, Sun in Your
+            Head #6, series curated by Alex Cunninham
+          </p>
+          <p>
             Screening of M/W/F Video Club material in collaboration with Ana
             Marie and XFR Collective at 15th Orphans Film Symposium, Wexner
             Center for the Arts, The Ohio State University
@@ -85,7 +93,7 @@ export default function InformationPage() {
           <h3>2017</h3>
           <p>
             "Lungs of Sugar," installation of three films at OnArte, Minusio,
-            Switzerland, curated by Kathrin Wolkowicz
+            Switzerland, curated by Katrin Wolkowicz
           </p>
         </div>
 
@@ -124,7 +132,7 @@ export default function InformationPage() {
           <p>
             <em>11 thru 12</em> and <em>Fluorescent/Azalea</em>, No Wave series
             curated by Kyle Stephens with Ministry of Culture of Brazil,
-            multiple locations throughout Brazil
+            multiple locations across Brazil
           </p>
         </div>
 
@@ -134,7 +142,7 @@ export default function InformationPage() {
             MoRUS Film Festival, <em>Notes on Ailanthus</em>, Women of the Lower
             East Side
           </p>
-          <p>Spectacle Theater, "In and Around Collaborative Projects"</p>
+          <p>Spectacle Theater, In and Around Collaborative Projects</p>
           <p>
             Radical Archives Conference, <em>More COLAB TV</em>, NYU
           </p>
@@ -177,8 +185,7 @@ export default function InformationPage() {
         <div className={styles.entry}>
           <h3>2011-12</h3>
           <p>
-            <em>11 thru 12</em>, Walker Art Center, Disarming Domesticity,
-            curated by Dean Otto
+            <em>11 thru 12</em>, Walker Art Center, Disarming Domesticity
           </p>
         </div>
 
@@ -189,7 +196,7 @@ export default function InformationPage() {
             <em>Fluorescent/Azalea</em>, <em>Lost Shoe Blues</em>:
           </p>
           <ul>
-            <li>Preserve and Protect, presented by Dan Strieble, MOMA, NYC</li>
+            <li>MOMA, NYC</li>
             <li>Vera, Groningen, The Netherlands</li>
             <li>WORM, Rotterdam, The Netherlands</li>
             <li>BUTFF, Breda, The Netherlands</li>
@@ -219,7 +226,7 @@ export default function InformationPage() {
           <ul>
             <li>56th Short Film Festival Oberhausen, Germany</li>
             <li>Austrian Film Museum, Vienna</li>
-            <li>Orphans 7 Film Symposium, NYC</li>
+            <li>Orphans 7 Film Symposium, NY NY</li>
             <li>20th Anniversary Celebration, Pleasure Dome, Toronto</li>
             <li>Orphans West, UCLA</li>
             <li>DOC NYC at IFC</li>
@@ -234,7 +241,7 @@ export default function InformationPage() {
             <em>Comfort with Money, Part 1</em>, at ABC No Rio, NYC
           </p>
           <p>
-            Welcome Sound: Audio Art in Roosevelt N.J. Homes,{" "}
+            Welcome Sound: Audio Art in Roosevelt (NJ) Homes,{" "}
             <em>Laughing and Clapping</em>, curator: Viktoria Estok
           </p>
           <p>Giant Ear, monthly segments of online radio</p>
@@ -289,8 +296,17 @@ export default function InformationPage() {
 
         <div className={styles.filmEntry}>
           <p>
+            <strong>2026</strong> — <em>Water Log (2)</em>, 10:50 minutes
+          </p>
+          <p>
+            <em>Halloween Pipe Song</em>, 4:45 minutes
+          </p>
+        </div>
+
+        <div className={styles.filmEntry}>
+          <p>
             <strong>2025</strong> —{" "}
-            <em>Water Log: Immersion, Displacement, Buoyancy</em>, 32 minutes
+            <em>WaterLog: Immersion, Displacement, Buoyancy</em>, 32 minutes
           </p>
         </div>
 
@@ -454,9 +470,12 @@ export default function InformationPage() {
             <strong>1989</strong> — Town Meeting Series on Housing, Dia Art
             Foundation, NYC
           </p>
+        </div>
+
+        <div className={styles.entry}>
           <p>
-            The Tenement; Place for Survival, Object of Reform, Museum of
-            Chinese in the Americas
+            <strong>1988</strong> — The Tenement; Place for Survival, Object of
+            Reform, Museum of Chinese in the Americas
           </p>
           <p>Art Awareness, Lexington, NY</p>
         </div>
@@ -692,7 +711,7 @@ export default function InformationPage() {
             <strong>1982</strong> — Animal Life, COLAB, Erikson Gallery, NYC
           </p>
           <p>Colab Graphics, SUNY, Purchase, NY</p>
-          <p>Mural America, New Harmony Gallery, Indiana (multiple entries)</p>
+          <p>Mural America, New Harmony Gallery, Indiana</p>
           <p>Mural America, Randolph Street Gallery, Chicago</p>
           <p>White Columns, NYC</p>
         </div>
@@ -771,9 +790,13 @@ export default function InformationPage() {
             <strong>2004</strong> — Andrea Callard papers collected by the Fales
             Library & Special Collections NYU
           </p>
+        </div>
+
+        <div className={styles.entry}>
           <p>
-            Avocet portfolio sponsored by National Endowment for the Arts (NEA)
-            and the New York State Council on the Arts (NYSCA)
+            <strong>1985-91</strong> — Avocet portfolio sponsored by National
+            Endowment for the Arts (NEA) and the New York State Council on the
+            Arts (NYSCA)
           </p>
         </div>
 
@@ -807,7 +830,6 @@ export default function InformationPage() {
             <strong>1992-1</strong> — Visiting artist, American Academy in Rome,
             Italy
           </p>
-          <p>Art Awareness, Lexington, NY</p>
         </div>
 
         <div className={styles.entry}>
@@ -815,7 +837,6 @@ export default function InformationPage() {
             <strong>1990</strong> — Williams College, Williamstown, MA
           </p>
           <p>The College of Saint Rose, Albany, NY</p>
-          <p>Art Awareness, Lexington, NY</p>
         </div>
 
         <div className={styles.entry}>
@@ -827,7 +848,13 @@ export default function InformationPage() {
 
         <div className={styles.entry}>
           <p>
-            <strong>1986-7</strong> — Rockland Center for the Arts, NYFA AIR
+            <strong>1987</strong> — Art Awareness, Lexington, NY
+          </p>
+        </div>
+
+        <div className={styles.entry}>
+          <p>
+            <strong>1986</strong> — Rockland Center for the Arts, NYFA AIR
             Project
           </p>
           <p>Studio in the Schools, Art Partners Project, NYC</p>
@@ -845,12 +872,9 @@ export default function InformationPage() {
             <strong>1984</strong> — Virginia Commonwealth University
           </p>
           <p>Center for Media Arts, NYC</p>
-        </div>
-
-        <div className={styles.entry}>
           <p>
-            <strong>1984-5</strong> — Carthage Central Schools, Black River, NY.
-            New York Foundation for the Arts (NYFA) AIR Project
+            Carthage Central Schools, Black River, NY. New York Foundation for
+            the Arts (NYFA) AIR Project
           </p>
         </div>
 
@@ -871,7 +895,7 @@ export default function InformationPage() {
 
         <div className={styles.entry}>
           <p>
-            <strong>1980</strong> — University of Kentucky, Lexington, KY
+            <strong>1980</strong> — University of Kentucky, Lexington, Ky.
           </p>
         </div>
       </section>
@@ -881,13 +905,9 @@ export default function InformationPage() {
 
         <ul className={styles.bibliography}>
           <li>
-            Madeleine Anderson, <em>The Insistence of Weeds</em>, Sixty-Eight
-            Institute, Copenhagen
-          </li>
-          <li>
-            Kathrin Wolkowicz, <em>Re-relating in Art Practice</em>, Rotterdam
-            2021, <em>Ailanthus Thru Azalea</em>, an interview with Andrea
-            Callard by Walter Forsberg, pp. 21-30
+            <em>Re-relating in Art Practice</em>, Rotterdam 2021,{" "}
+            <em>Ailanthus Thru Azalea</em>, an interview with Andrea Callard by
+            Walter Forsberg, pp. 21-30
           </li>
           <li>
             <em>Magasin, Especes D'Espace</em>, The Eighties First Part, pp.
@@ -979,7 +999,7 @@ export default function InformationPage() {
       </section>
 
       <section className={styles.section}>
-        <h2>Professional Experience</h2>
+        <h2>Professional Experiences</h2>
 
         <div className={styles.entry}>
           <p>
@@ -1059,7 +1079,7 @@ export default function InformationPage() {
             <strong>2013-2024</strong> — Founding member and Secretary for the
             XFR Collective, Inc., a non-profit org partnering with artists,
             activists, individuals, & groups to lower the barriers to preserving
-            at-risk a/v materials. Numerous projects.
+            at-risk a/v materials.
           </p>
         </div>
 
